@@ -24,6 +24,7 @@ TAC_ITEMS = {
 TAC_BY_ID = {}
 for _, t in ipairs(TAC_ITEMS) do TAC_BY_ID[t.id] = t end
 TAC_NVG = "tac_nvg"
+TAC_NVG_ITEMS = {"tac_nvg", "tac_helmet_nvg"}      -- (worn items that are night vision: the goggles, the helmet with them)
 
 -- the registry keys that make them inventory items: every machine, from both inits (MODDING.md)
 function TacRegister()
@@ -45,6 +46,16 @@ function TacClothing()
 	InventoryClothing({id = TAC_NVG, name = "Night Vision Goggles", slot = "head", layer = 2, rigid = true,
 		vox = "MOD/vox/tac_nvg.vox", parts = "head", covers = "", tint = false, armor = 0.02, mobility = 0, noise = 0,
 		type = "equipment.head.nightvision", price = 1200, icon = "icons/tac_nvg.png", drop = "vox/drop_tac_nvg.vox"})
+	TacMilitaryItems()                                 -- helmets, uniforms, plate carriers, back packs (tac_clothes.lua)
+end
+
+-- does this list of worn ids hold night vision?
+function TacHasNvg(list)
+	local w = " " .. (list or "") .. " "
+	for _, id in ipairs(TAC_NVG_ITEMS) do
+		if string.find(w, " " .. id .. " ", 1, true) then return true end
+	end
+	return false
 end
 
 -- (host) the tools become game tools

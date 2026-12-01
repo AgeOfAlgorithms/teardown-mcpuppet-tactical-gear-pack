@@ -24,8 +24,7 @@ local function ppApply(want)
 end
 
 function TacNvgWorn()
-	local w = " " .. GetString("inventory.worn." .. GetLocalPlayer()) .. " "
-	return string.find(w, " " .. TAC_NVG .. " ", 1, true) ~= nil
+	return TacHasNvg(GetString("inventory.worn." .. GetLocalPlayer()))
 end
 
 function TacNvgOn()
@@ -104,7 +103,7 @@ function TacNvgServerTick()
 	local live = {}
 	for _, p in ipairs(GetAllPlayers()) do
 		live[p] = true
-		local wears = string.find(" " .. GetString("inventory.wear." .. p) .. " ", " " .. TAC_NVG .. " ", 1, true) ~= nil
+		local wears = TacHasNvg(GetString("inventory.wear." .. p))
 		if wears and (not nvgNoLight[p] or again) then
 			SetPlayerParam("flashlightallowed", false, p)
 			if not nvgNoLight[p] then                                    -- (just put on: a flashlight that was on goes off)

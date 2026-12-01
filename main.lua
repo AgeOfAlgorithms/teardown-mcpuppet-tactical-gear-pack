@@ -6,6 +6,7 @@
 #include "script/toolanimation.lua"
 #include "inventory_api.lua"
 #include "tac_common.lua"
+#include "tac_clothes.lua"
 #include "tac_throw.lua"
 #include "tac_place.lua"
 #include "tac_sensor.lua"
