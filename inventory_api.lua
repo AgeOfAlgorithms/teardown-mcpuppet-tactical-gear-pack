@@ -31,6 +31,9 @@
 --         full-size 0.1 m voxels: a scaled-down vox makes a static body that hangs in the air). mod: your mod's id
 --         (found by itself when left out).
 -- price:  what the store asks for the item (an integer; -1 = not for sale; left out = the store decides).
+-- materials: what ONE item is made of, in grams: "cloth:600 plastic:12" (the Inventory's MODDING.md, "What items
+--         are made of": steel aluminium copper zinc tin lead gold silver wood paper cloth wool leather rubber plastic
+--         glass ceramic stone explosive fuel water food).
 --
 -- A MELEE WEAPON (the Inventory mod swings it, follows it as the hit box, deals the damage):
 --
@@ -42,7 +45,8 @@
 -- along +y). length: m from the grip to the tip. hands: 1 or 2. style: slash, stab, chop (one hand), smash, sweep,
 -- thrust (two). power: share of full health a hit takes (0-1). delay: s from the click to the blow. cooldown: s
 -- after it. knockback: m/s. Optional: hole = {soft, medium, hard} MakeHole radii (m), push (impulse on loose
--- things), multi = true (hits everyone it passes through), sound = "s" / "m" / "l" (the whoosh), price, icon, type.
+-- things), multi = true (hits everyone it passes through), sound = "s" / "m" / "l" (the whoosh), price, icon, type,
+-- materials.
 -- Advanced: swing = {wind = {x, y, z, pitch, roll, yaw}, hit = {...}, thru = {...}} - your own three poses instead of
 -- a style (the guide), carry = {x, y, z, pitch, roll, yaw} - the carried pose, the same as your prefab's tp_action.
 --
@@ -155,6 +159,7 @@ local function wbRegister()
 			SetString(k .. "category", "weapon")
 			SetString(k .. "type", d.type or ("weapon.melee." .. (hands == 2 and "twohanded" or "onehanded") .. "." .. id))
 			if d.price and not HasKey(k .. "price") then SetInt(k .. "price", d.price) end
+			if d.materials then SetString(k .. "materials", d.materials) end
 			SetString(k .. "icon", d.icon or "")
 			SetString(k .. "mod", d.mod or wbModId({vox = d.prefab}))
 			SetInt(k .. "ext", 1)                                  -- (last: Wardrobe takes the weapon in when it sees this)
@@ -173,6 +178,7 @@ local function wbRegister()
 			-- the weapons say "weapon" (inventory.weapons.<id>.category)
 			SetString(k .. ".category", "equipment")
 			if d.price then SetInt(k .. ".price", d.price) end        -- (what a store asks: -1 = not for sale; none = the store's own rule)
+			if d.materials then SetString(k .. ".materials", d.materials) end   -- (grams of each material in one item)
 			SetFloat(k .. ".mobility", d.mobility or 0)
 			SetFloat(k .. ".noise", d.noise or 0)
 			SetFloat(k .. ".swim", d.swim or 0)

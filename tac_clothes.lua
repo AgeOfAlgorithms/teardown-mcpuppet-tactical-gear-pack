@@ -4,57 +4,57 @@ function TacMilitaryItems()
 	InventoryClothing({id = "tac_helmet", name = "Combat Helmet", slot = "head", layer = 2, vox = "MOD/vox/tac_helmet.vox",
 		parts = "head",
 		covers = "",
-		tint = false, armor = 0.20, mobility = -0.01, noise = 0.02, swim = -0.05, type = "armor.head.combathelmet", price = 600, icon = "icons/tac_helmet.png", drop = "vox/drop_tac_helmet.vox"})
+		tint = false, armor = 0.20, mobility = -0.01, noise = 0.02, swim = -0.05, type = "armor.head.combathelmet", materials = "cloth:1100 plastic:250 steel:30", price = 600, icon = "icons/tac_helmet.png", drop = "vox/drop_tac_helmet.vox"})
 	InventoryClothing({id = "tac_helmet_comms", name = "Combat Helmet (Headset)", slot = "head", layer = 2, vox = "MOD/vox/tac_helmet_comms.vox",
 		parts = "head",
 		covers = "",
-		tint = false, armor = 0.20, mobility = -0.01, noise = 0.02, swim = -0.05, type = "armor.head.combathelmet", price = 800, icon = "icons/tac_helmet_comms.png", drop = "vox/drop_tac_helmet_comms.vox"})
+		tint = false, armor = 0.20, mobility = -0.01, noise = 0.02, swim = -0.05, type = "armor.head.combathelmet", materials = "cloth:1100 plastic:450 steel:40 rubber:40 copper:30", price = 800, icon = "icons/tac_helmet_comms.png", drop = "vox/drop_tac_helmet_comms.vox"})
 	InventoryClothing({id = "tac_helmet_nvg", name = "Combat Helmet (Night Vision)", slot = "head", layer = 2, vox = "MOD/vox/tac_helmet_nvg.vox",
 		parts = "head",
 		covers = "",
-		tint = false, armor = 0.20, mobility = -0.01, noise = 0.02, swim = -0.05, type = "armor.head.combathelmet", price = 1700, icon = "icons/tac_helmet_nvg.png", drop = "vox/drop_tac_helmet_nvg.vox"})
+		tint = false, armor = 0.20, mobility = -0.01, noise = 0.02, swim = -0.05, type = "armor.head.combathelmet", materials = "cloth:1100 plastic:500 aluminium:200 glass:120 rubber:30 steel:30 copper:20", price = 1700, icon = "icons/tac_helmet_nvg.png", drop = "vox/drop_tac_helmet_nvg.vox"})
 	InventoryClothing({id = "tac_boonie", name = "Boonie Hat", slot = "head", layer = 2, vox = "MOD/vox/tac_boonie.vox",
 		parts = "head",
 		covers = "",
-		tint = false, armor = 0.02, mobility = 0.00, noise = -0.02, swim = 0.00, type = "clothing.head.boonie", price = 80, icon = "icons/tac_boonie.png", drop = "vox/drop_tac_boonie.vox"})
+		tint = false, armor = 0.02, mobility = 0.00, noise = -0.02, swim = 0.00, type = "clothing.head.boonie", materials = "cloth:120", price = 80, icon = "icons/tac_boonie.png", drop = "vox/drop_tac_boonie.vox"})
 	InventoryClothing({id = "tac_beret", name = "Beret", slot = "head", layer = 2, vox = "MOD/vox/tac_beret.vox",
 		parts = "head",
 		covers = "",
-		tint = false, armor = 0.01, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.head.beret", price = 80, icon = "icons/tac_beret.png", drop = "vox/drop_tac_beret.vox"})
+		tint = false, armor = 0.01, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.head.beret", materials = "wool:100 leather:10", price = 80, icon = "icons/tac_beret.png", drop = "vox/drop_tac_beret.vox"})
 	InventoryClothing({id = "tac_shirt", name = "Combat Shirt", slot = "top", layer = 1, vox = "MOD/vox/tac_shirt.vox",
 		parts = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
 		covers = "chest stomach shoulder_l shoulder_r arm_upper_l arm_upper_r arm_lower_l arm_lower_r",
-		tint = false, armor = 0.05, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.combatshirt", price = 150, icon = "icons/tac_shirt.png", drop = "vox/drop_tac_shirt.vox"})
+		tint = false, armor = 0.05, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.combatshirt", materials = "cloth:350 plastic:5", price = 150, icon = "icons/tac_shirt.png", drop = "vox/drop_tac_shirt.vox"})
 	InventoryClothing({id = "tac_carrier", name = "Plate Carrier", slot = "top", layer = 1, vox = "MOD/vox/tac_carrier.vox",
 		parts = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
 		covers = "chest stomach shoulder_l shoulder_r arm_upper_l arm_upper_r arm_lower_l arm_lower_r",
-		tint = false, armor = 0.35, mobility = -0.03, noise = 0.05, swim = -0.10, type = "armor.upper.platecarrier", price = 1200, icon = "icons/tac_carrier.png", drop = "vox/drop_tac_carrier.vox"})
+		tint = false, armor = 0.35, mobility = -0.03, noise = 0.05, swim = -0.10, type = "armor.upper.platecarrier", materials = "ceramic:3600 plastic:1600 cloth:1300 steel:20", price = 1200, icon = "icons/tac_carrier.png", drop = "vox/drop_tac_carrier.vox"})
 	InventoryClothing({id = "tac_carrier_medic", name = "Medic Plate Carrier", slot = "top", layer = 1, vox = "MOD/vox/tac_carrier_medic.vox",
 		parts = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
 		covers = "chest stomach shoulder_l shoulder_r arm_upper_l arm_upper_r arm_lower_l arm_lower_r",
-		tint = false, armor = 0.35, mobility = -0.03, noise = 0.05, swim = -0.10, type = "armor.upper.platecarrier.medic", price = 1250, icon = "icons/tac_carrier_medic.png", drop = "vox/drop_tac_carrier_medic.vox"})
+		tint = false, armor = 0.35, mobility = -0.03, noise = 0.05, swim = -0.10, type = "armor.upper.platecarrier.medic", materials = "ceramic:3600 plastic:1750 cloth:1600 steel:20", price = 1250, icon = "icons/tac_carrier_medic.png", drop = "vox/drop_tac_carrier_medic.vox"})
 	InventoryClothing({id = "tac_carrier_breacher", name = "Breacher Plate Carrier", slot = "top", layer = 1, vox = "MOD/vox/tac_carrier_breacher.vox",
 		parts = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
 		covers = "chest stomach shoulder_l shoulder_r arm_upper_l arm_upper_r arm_lower_l arm_lower_r",
-		tint = false, armor = 0.35, mobility = -0.03, noise = 0.05, swim = -0.10, type = "armor.upper.platecarrier.breacher", price = 1250, icon = "icons/tac_carrier_breacher.png", drop = "vox/drop_tac_carrier_breacher.vox"})
+		tint = false, armor = 0.35, mobility = -0.03, noise = 0.05, swim = -0.10, type = "armor.upper.platecarrier.breacher", materials = "ceramic:3600 plastic:1670 cloth:1300 lead:380 copper:20 explosive:25 steel:20 zinc:10", price = 1250, icon = "icons/tac_carrier_breacher.png", drop = "vox/drop_tac_carrier_breacher.vox"})
 	InventoryClothing({id = "tac_carrier_grenadier", name = "Grenadier Plate Carrier", slot = "top", layer = 1, vox = "MOD/vox/tac_carrier_grenadier.vox",
 		parts = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
 		covers = "chest stomach shoulder_l shoulder_r arm_upper_l arm_upper_r arm_lower_l arm_lower_r",
-		tint = false, armor = 0.35, mobility = -0.03, noise = 0.05, swim = -0.10, type = "armor.upper.platecarrier.grenadier", price = 1250, icon = "icons/tac_carrier_grenadier.png", drop = "vox/drop_tac_carrier_grenadier.vox"})
+		tint = false, armor = 0.35, mobility = -0.03, noise = 0.05, swim = -0.10, type = "armor.upper.platecarrier.grenadier", materials = "ceramic:3600 plastic:1600 cloth:1300 aluminium:600 steel:320 explosive:200 copper:60", price = 1250, icon = "icons/tac_carrier_grenadier.png", drop = "vox/drop_tac_carrier_grenadier.vox"})
 	InventoryClothing({id = "tac_pants", name = "Combat Trousers", slot = "legs", layer = 1, vox = "MOD/vox/tac_pants.vox",
 		parts = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
 		covers = "pelvis leg_upper_l leg_upper_r leg_lower_l leg_lower_r",
-		tint = false, armor = 0.06, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.lower.combattrousers", price = 150, icon = "icons/tac_pants.png", drop = "vox/drop_tac_pants.vox"})
+		tint = false, armor = 0.06, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.lower.combattrousers", materials = "cloth:550 plastic:40 steel:5", price = 150, icon = "icons/tac_pants.png", drop = "vox/drop_tac_pants.vox"})
 	InventoryClothing({id = "tac_boots", name = "Combat Boots", slot = "feet", layer = 1, vox = "MOD/vox/tac_boots.vox",
 		parts = "foot_l toes_l foot_r toes_r",
 		covers = "foot_l foot_r toes_l toes_r",
-		tint = false, armor = 0.04, mobility = 0.00, noise = 0.05, swim = -0.05, type = "clothing.feet.combatboots", price = 200, icon = "icons/tac_boots.png", drop = "vox/drop_tac_boots.vox"})
+		tint = false, armor = 0.04, mobility = 0.00, noise = 0.05, swim = -0.05, type = "clothing.feet.combatboots", materials = "leather:900 rubber:600 cloth:300 steel:20", price = 200, icon = "icons/tac_boots.png", drop = "vox/drop_tac_boots.vox"})
 	InventoryClothing({id = "tac_radio", name = "Radio Pack", slot = "back", layer = 3, rigid = true, vox = "MOD/vox/tac_radio.vox",
 		parts = "chest",
 		covers = "",
-		tint = false, armor = 0.00, mobility = -0.01, noise = 0.02, swim = 0.00, type = "equipment.back.radio", price = 500, icon = "icons/tac_radio.png", drop = "vox/drop_tac_radio.vox"})
+		tint = false, armor = 0.00, mobility = -0.01, noise = 0.02, swim = 0.00, type = "equipment.back.radio", materials = "aluminium:2200 plastic:900 steel:500 copper:400 cloth:400 glass:50", price = 500, icon = "icons/tac_radio.png", drop = "vox/drop_tac_radio.vox"})
 	InventoryClothing({id = "tac_rocketpack", name = "Rocket Pack", slot = "back", layer = 3, rigid = true, vox = "MOD/vox/tac_rocketpack.vox",
 		parts = "chest",
 		covers = "",
-		tint = false, armor = 0.00, mobility = -0.02, noise = 0.03, swim = 0.00, type = "equipment.back.rocketpack", price = 400, icon = "icons/tac_rocketpack.png", drop = "vox/drop_tac_rocketpack.vox"})
+		tint = false, armor = 0.00, mobility = -0.02, noise = 0.03, swim = 0.00, type = "equipment.back.rocketpack", materials = "steel:1800 explosive:1800 aluminium:1000 cloth:300 plastic:200", price = 400, icon = "icons/tac_rocketpack.png", drop = "vox/drop_tac_rocketpack.vox"})
 end

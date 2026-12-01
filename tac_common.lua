@@ -3,22 +3,23 @@
 -- clients. Globals only: each included file keeps its own locals (Teardown's #include gives no access to them).
 
 TAC_ITEMS = {
-	-- id, name, prefab name, price, ammo (one item = a pack of that many; nil: no ammo), spent (gone with the last), tip
-	{id = "tac_binoculars", name = "Binoculars", file = "binoculars", price = 400,
+	-- id, name, prefab name, price, ammo (one item = a pack of that many; nil: no ammo), spent (gone with the last),
+	-- materials (grams in one item as bought, the whole pack: the Inventory's MODDING.md, "What items are made of"), tip
+	{id = "tac_binoculars", name = "Binoculars", file = "binoculars", price = 400, materials = "aluminium:350 glass:250 plastic:150 rubber:80 steel:20",
 		tip = "Hold LMB to look through them|Shows the range to what you look at"},
-	{id = "tac_sensor", name = "Motion Sensor", file = "sensor", price = 1500,
+	{id = "tac_sensor", name = "Motion Sensor", file = "sensor", price = 1500, materials = "plastic:400 copper:60 aluminium:50 glass:40 steel:30",
 		tip = "Held: pings every 2.5 s|Reveals players moving within 30 m"},
-	{id = "tac_glowstick", name = "Glowstick", file = "glowstick", price = 60, ammo = 5, spent = true,
+	{id = "tac_glowstick", name = "Glowstick", file = "glowstick", price = 60, ammo = 5, spent = true, materials = "plastic:80 glass:10",
 		tip = "LMB: crack and throw one|Glows green for 3 minutes"},
-	{id = "tac_flashbang", name = "Flashbang", file = "flashbang", price = 300, ammo = 2, spent = true,
+	{id = "tac_flashbang", name = "Flashbang", file = "flashbang", price = 300, ammo = 2, spent = true, materials = "steel:360 aluminium:60 explosive:60 plastic:20",
 		tip = "LMB: throw (1.8 s fuse)|Blinds and deafens whoever sees it"},
-	{id = "tac_smoke", name = "Smoke Grenade", file = "smoke", price = 250, ammo = 2, spent = true,
+	{id = "tac_smoke", name = "Smoke Grenade", file = "smoke", price = 250, ammo = 2, spent = true, materials = "explosive:660 steel:500 aluminium:20",
 		tip = "LMB: throw (1.5 s fuse)|A thick cloud for 25 s"},
-	{id = "tac_c4", name = "C4", file = "c4", price = 800, ammo = 1, spent = true,
+	{id = "tac_c4", name = "C4", file = "c4", price = 800, ammo = 1, spent = true, materials = "explosive:570 plastic:200 copper:30 steel:20",
 		tip = "LMB: stick it where you aim, or throw it|LMB again: detonate"},
-	{id = "tac_claymore", name = "Claymore", file = "claymore", price = 700, ammo = 1, spent = true,
+	{id = "tac_claymore", name = "Claymore", file = "claymore", price = 700, ammo = 1, spent = true, materials = "steel:730 explosive:680 plastic:300 copper:30",
 		tip = "LMB: set it down facing where you look|Fires at players who walk into its front"},
-	{id = "tac_wiretrap", name = "Wire Trap", file = "wiretrap", price = 500, ammo = 1, spent = true,
+	{id = "tac_wiretrap", name = "Wire Trap", file = "wiretrap", price = 500, ammo = 1, spent = true, materials = "steel:300 explosive:250 plastic:60 copper:5",
 		tip = "LMB: plant the charge, LMB: hook the wire|Whoever crosses the wire sets it off"},
 }
 TAC_BY_ID = {}
@@ -34,6 +35,7 @@ function TacRegister()
 		SetInt(k .. ".price", t.price)
 		SetString(k .. ".icon", "icons/" .. t.id .. ".png")
 		SetString(k .. ".tip", t.tip)
+		SetString(k .. ".materials", t.materials)
 		if t.ammo then
 			SetInt(k .. ".ammo", t.ammo)
 			SetBool(k .. ".spent", t.spent == true)
@@ -45,7 +47,8 @@ end
 function TacClothing()
 	InventoryClothing({id = TAC_NVG, name = "Night Vision Goggles", slot = "head", layer = 2, rigid = true,
 		vox = "MOD/vox/tac_nvg.vox", parts = "head", covers = "", tint = false, armor = 0.02, mobility = 0, noise = 0,
-		type = "equipment.head.nightvision", price = 1200, icon = "icons/tac_nvg.png", drop = "vox/drop_tac_nvg.vox"})
+		type = "equipment.head.nightvision",
+		materials = "plastic:250 glass:120 aluminium:100 rubber:30 copper:20 steel:10", price = 1200, icon = "icons/tac_nvg.png", drop = "vox/drop_tac_nvg.vox"})
 	TacMilitaryItems()                                 -- helmets, uniforms, plate carriers, back packs (tac_clothes.lua)
 end
 
